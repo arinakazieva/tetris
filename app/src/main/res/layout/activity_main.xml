@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1a1a2e"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TETRIS"
+            android:textSize="48sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginBottom="40dp"/>
+
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:text="СТАРТ ИГРЫ"
+            android:textSize="20sp"
+            android:textColor="#FFFFFF"
+            android:background="#4CAF50"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnSettings"
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:text="НАСТРОЙКИ"
+            android:textSize="20sp"
+            android:textColor="#FFFFFF"
+            android:background="#2196F3"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- НОВАЯ КНОПКА СТАТИСТИКИ -->
+        <Button
+            android:id="@+id/btnStats"
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:text="СТАТИСТИКА"
+            android:textSize="20sp"
+            android:textColor="#FFFFFF"
+            android:background="#9C27B0"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnExit"
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:text="ВЫХОД"
+            android:textSize="20sp"
+            android:textColor="#FFFFFF"
+            android:background="#F44336"/>
+
+    </LinearLayout>
+
+</FrameLayout>

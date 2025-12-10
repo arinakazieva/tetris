@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="btnPause" type="id" />
+    <item name="btnRotate" type="id" />
+    <item name="btnDown" type="id" />
+    <item name="btnRight" type="id" />
+    <item name="btnBack" type="id" />
+    <item name="btnLeft" type="id" />
+    <item name="gameText" type="id" />
+    <item name="restartButton" type="id" />
+</resources>
